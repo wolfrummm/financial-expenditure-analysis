@@ -1,0 +1,1 @@
+"""Reproducible household expenditure analysis."""
